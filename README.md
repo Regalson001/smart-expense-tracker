@@ -1,5 +1,5 @@
 
-# SmartExpense – Personal Expense & Budget Tracker
+# {Personal Expense & Budget Tracker}
 
 SmartExpense is a web-based personal finance management application designed to help individuals monitor income, manage expenses, establish budgets, and understand their spending habits.
 
