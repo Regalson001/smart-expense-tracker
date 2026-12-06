@@ -1,0 +1,4 @@
+
+# SmartExpense - Python Dependencies
+
+Flask>=3.1,<4.0
